@@ -15,21 +15,22 @@ import { useTypewriter } from '../hooks/useTypewriter'
 
 const COMMANDS: Record<string, string[]> = {
   whoami: [
-    "I'm a full-stack developer obsessed with clean systems and honest code.",
-    'Comfortable from the database query to the pixel — happiest at the seams.',
-    'Currently building things that matter, breaking things that deserve it.',
+    "I'm a frontend developer obsessed with fluid interfaces and honest motion.",
+    'Comfortable from component architecture to the pixel — happiest at the seams.',
+    'Currently building things that move, breaking things that deserve it.',
   ],
   'ls projects': [
-    'drwxr-xr-x  Koodi-NG      — Next-gen collaborative coding environment.',
-    'drwxr-xr-x  ED-Library     — Educational component library for the web.',
-    'drwxr-xr-x  Oga.work       — Freelance marketplace built for West Africa.',
+    'drwxr-xr-x  Koodi-NG      — AI-Powered voice banking systems for rural areas(koodi.com.ng).',
+    'drwxr-xr-x  ED-Library     — Ed-tech platform for schools in West Africa(ed-library.app.',
+    'drwxr-xr-x  Profile Terminal     — Interactive fake terminal with animated commands offers developers a stylish, accessible CLI interface to showcase projects and contact info seamlessly.',
+    'drwxr-xr-x  Oga.work       — Freelance marketplace built for West Africa(Still under production).',
   ],
   'cat contact.txt': [
     '──────────────────────────────────',
-    '  email  : hello@yourname.dev',
-    '  github : github.com/yourhandle',
-    '  twitter: @yourhandle',
-    '  linkedin: linkedin.com/in/yourname',
+    '  email  : thedavidpeter0511@gmail.com',
+    '  github : github.com/Developer-Lounge',
+    '  discord: discord.com/users/1159183948233056256',
+    '  linkedin: linkedin.com/in/david-peter-9b860b179/',
     '──────────────────────────────────',
   ],
   help: [
