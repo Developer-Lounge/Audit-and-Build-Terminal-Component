@@ -22,8 +22,8 @@ const COMMANDS: Record<string, string[]> = {
   'ls projects': [
     'drwxr-xr-x  Koodi-NG      — AI-Powered voice banking systems for rural areas(koodi.com.ng).',
     'drwxr-xr-x  ED-Library     — Ed-tech platform for schools in West Africa(ed-library.app.',
-    'drwxr-xr-x  Profile Terminal     — Interactive fake terminal with animated commands offers developers a stylish, accessible CLI interface to showcase projects and contact info seamlessly.',
-    'drwxr-xr-x  Oga.work       — Freelance marketplace built for West Africa(Still under production).',
+    'drwxr-xr-x  Profile Terminal     — Interactive fake terminal with animated commands offering a stylish, accessible CLI interface to showcase projects and contact info seamlessly.',
+    'drwxr-xr-x  Oga.work       — Artisans and skilled professionals marketplace built for West Africa(Still under production).',
   ],
   'cat contact.txt': [
     '──────────────────────────────────',
