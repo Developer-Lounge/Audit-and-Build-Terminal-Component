@@ -31,6 +31,7 @@ const COMMANDS: Record<string, string[]> = {
     '  github : github.com/Developer-Lounge',
     '  discord: discord.com/users/1159183948233056256',
     '  linkedin: linkedin.com/in/david-peter-9b860b179/',
+    '  wakatime: wakatime.com/@_0xD5L',
     '──────────────────────────────────',
   ],
   help: [
