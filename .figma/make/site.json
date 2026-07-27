@@ -1,0 +1,10 @@
+{
+  "description": "Interactive fake terminal with animated commands offers developers a stylish, accessible CLI interface to showcase projects and contact info seamlessly.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
